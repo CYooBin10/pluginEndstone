@@ -324,7 +324,7 @@ wheels = [
 
 [[package]]
 name = "endstone"
-version = "0.11.3"
+version = "0.11.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -348,16 +348,16 @@ dependencies = [
     { name = "typing-extensions" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ad/db/fb8fbd1c498cbc2d3c31f2b6141fd8a4f45fb84374cc48ce98289a9c169c/endstone-0.11.3-cp310-cp310-manylinux_2_31_x86_64.whl", hash = "sha256:89d6c0b3fecf749950731bf2ef2f6e75ae74910dbad66601b1ea0baf158133c2", size = 49849636, upload-time = "2026-04-02T16:22:55.898Z" },
-    { url = "https://files.pythonhosted.org/packages/57/8b/3b58bf75b29b7c487c48d7995f253047028d448c9fc1f081797a7ac87d23/endstone-0.11.3-cp310-cp310-win_amd64.whl", hash = "sha256:0cb3be2256f3b457090dcc657402b91bd6cfb8b0c3e5ddeaea1e4bbc90cc440a", size = 34874071, upload-time = "2026-04-02T16:23:00.748Z" },
-    { url = "https://files.pythonhosted.org/packages/94/e1/9be374f6ec0d03e09b262ba6b1c24a94521160de769502a3df5e79d48bb4/endstone-0.11.3-cp311-cp311-manylinux_2_31_x86_64.whl", hash = "sha256:60db0f466346abfb5857de5b3dc6008b7c4e72fdc3177aa6a5a72fb48f21a96c", size = 50009989, upload-time = "2026-04-02T16:23:05.186Z" },
-    { url = "https://files.pythonhosted.org/packages/81/3a/bf61a21c1a743f8cedb9c2f3c316aaef57457b1cce5978b730bb88cd5847/endstone-0.11.3-cp311-cp311-win_amd64.whl", hash = "sha256:8794c421fd30ec384327bf85215a05e1b3a725f6999863e94827ba7416478bde", size = 34870154, upload-time = "2026-04-02T16:23:10.023Z" },
-    { url = "https://files.pythonhosted.org/packages/6a/30/dd5302801391f4b904234e4f465f1553fffef6a5e94b8cc67a4282683043/endstone-0.11.3-cp312-cp312-manylinux_2_31_x86_64.whl", hash = "sha256:b40190e315477565843d9428527df3fa44242afd60a68ff0800fe6dd85306b15", size = 50341049, upload-time = "2026-04-02T16:23:15.991Z" },
-    { url = "https://files.pythonhosted.org/packages/b7/d3/2c5bfd2da150a8f241172fb333f066cc641dcd11c35701c34421a5774901/endstone-0.11.3-cp312-cp312-win_amd64.whl", hash = "sha256:8eb488449e5769099e933edb469d8e0718d8d735591e17ba00f00cf38076b5c8", size = 34924067, upload-time = "2026-04-02T16:23:21.147Z" },
-    { url = "https://files.pythonhosted.org/packages/34/17/55799fff2549158cb7350ec3ffcb9de48761de1107dd9275d213e0daf4bc/endstone-0.11.3-cp313-cp313-manylinux_2_31_x86_64.whl", hash = "sha256:2af85406a48b072b8a8084d081210d750cb550736ed63da8fbd50eb453c5a05f", size = 50338721, upload-time = "2026-04-02T16:23:27.468Z" },
-    { url = "https://files.pythonhosted.org/packages/4a/45/6b42fe3e107877cf130b1126ee9cd181a9ad58736c5d8de3a8ac1693268a/endstone-0.11.3-cp313-cp313-win_amd64.whl", hash = "sha256:a018bca4e9e001c018dcb022ece17ee42eda715e0e52076bfd65f8d98ce1eafb", size = 35016960, upload-time = "2026-04-02T16:23:32.477Z" },
-    { url = "https://files.pythonhosted.org/packages/3c/ca/87019f52895bdf0053b00c4453c445b6531136d5338fd5829be50361aee2/endstone-0.11.3-cp314-cp314-manylinux_2_31_x86_64.whl", hash = "sha256:0fd1af722da3f913955c1f97849044132dace461f35a645d71d3e3960d320f33", size = 50300552, upload-time = "2026-04-02T16:23:39.002Z" },
-    { url = "https://files.pythonhosted.org/packages/28/19/76880e4a7cd9bfb465d8f809f3382e456013dd176d4a78f6874166577e01/endstone-0.11.3-cp314-cp314-win_amd64.whl", hash = "sha256:7776b31cb7379abce349ebe1467dc5acaef1de9e9e0ae7f9ce4287f76cff2b57", size = 35363771, upload-time = "2026-04-02T16:23:44.153Z" },
+    { url = "https://files.pythonhosted.org/packages/97/de/ca0fc4121a49fb18163aa067218e296cc3dda02e884bedef3fa87833de11/endstone-0.11.4-cp310-cp310-manylinux_2_31_x86_64.whl", hash = "sha256:7aabb1b05b6f77a2aa9819f54ff2f0f36de56f1b324da6caa872e343d6daec21", size = 37931829, upload-time = "2026-05-26T14:46:04.096Z" },
+    { url = "https://files.pythonhosted.org/packages/48/7c/c76cfb16e39d590d5bdba299e5cfa0ab8b177480191934308698fef7f695/endstone-0.11.4-cp310-cp310-win_amd64.whl", hash = "sha256:3332998b16a0d7450cb68a642fb71df56bb2bfb966f0f2bf17d708c7152c86f6", size = 19244728, upload-time = "2026-05-26T14:46:06.937Z" },
+    { url = "https://files.pythonhosted.org/packages/a5/fb/111fb1bb3b0c8eee43a485fab1d9156da0485e0a209145a8140ed4e06542/endstone-0.11.4-cp311-cp311-manylinux_2_31_x86_64.whl", hash = "sha256:eec35aab0010210b1e4f46905280dc7f13cb169c73886d9de5ed808199f8056b", size = 38091301, upload-time = "2026-05-26T14:46:09.706Z" },
+    { url = "https://files.pythonhosted.org/packages/db/64/bf9bea8f47097efa7f7bc146dca50bef3ef66ebca53b44f9f484262f7bac/endstone-0.11.4-cp311-cp311-win_amd64.whl", hash = "sha256:6b7034666b1f171aa2c0342c72f17fc8fd6d713d1adca40c0f67f83cb6b65b2a", size = 19272137, upload-time = "2026-05-26T14:46:12.143Z" },
+    { url = "https://files.pythonhosted.org/packages/58/d8/5e8403baa4933e5574f90db51756480a24bc890d49d4323d1bc26e25731a/endstone-0.11.4-cp312-cp312-manylinux_2_31_x86_64.whl", hash = "sha256:55e0a5e00cd9d507620aa421d2cac08c405c6740310dece6ae54df8f2122ac88", size = 38419615, upload-time = "2026-05-26T14:46:14.815Z" },
+    { url = "https://files.pythonhosted.org/packages/f2/33/3b37341cfa647f28221a6547ef3f9d9c93004f366ed68bb8ed901f959bff/endstone-0.11.4-cp312-cp312-win_amd64.whl", hash = "sha256:7c017a3c1e2be4759d1b3479695201ca46460d56e978cc7921aba02e2643ba07", size = 19109776, upload-time = "2026-05-26T14:46:17.469Z" },
+    { url = "https://files.pythonhosted.org/packages/04/8d/9e564751fb3bbcd805838112a5cd688665014f6cc80c60234acd693a68b1/endstone-0.11.4-cp313-cp313-manylinux_2_31_x86_64.whl", hash = "sha256:9716619ec0aede45f48138ef1db26babda207cf39d75ef1f0ceb726702df5b4a", size = 38420273, upload-time = "2026-05-26T14:46:20.042Z" },
+    { url = "https://files.pythonhosted.org/packages/22/58/bf3ced682b3f57f7b434e570891b84366b11786509f640b7dc2dee1addc8/endstone-0.11.4-cp313-cp313-win_amd64.whl", hash = "sha256:ab69ea57a2834a1aa2b24bf4104439129905fbd90100a5a9bc47df19aa7f5d4e", size = 19108811, upload-time = "2026-05-26T14:46:22.688Z" },
+    { url = "https://files.pythonhosted.org/packages/0d/10/88ac92dbe42ef782dc1a603b66d77a18ab2911d8eaad81b295ad1642625b/endstone-0.11.4-cp314-cp314-manylinux_2_31_x86_64.whl", hash = "sha256:89218b8a8d620a002beeb5e862d15d94b397c71c977d99de347fa0ab78a8ad53", size = 38387949, upload-time = "2026-05-26T14:46:25.257Z" },
+    { url = "https://files.pythonhosted.org/packages/34/e8/c78410ac89efe1a96b619093a7cd476601e9f49d598ab3bdf2535c6ceffd/endstone-0.11.4-cp314-cp314-win_amd64.whl", hash = "sha256:b29505ad22a3697893a8e63b68fc20df5e9e58bb8c76e507a3bf427d25946893", size = 19312160, upload-time = "2026-05-26T14:46:28.213Z" },
 ]
 
 [[package]]
