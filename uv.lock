@@ -324,7 +324,7 @@ wheels = [
 
 [[package]]
 name = "endstone"
-version = "0.11.3"
+version = "0.11.8"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -343,21 +343,20 @@ dependencies = [
     { name = "pyyaml" },
     { name = "requests" },
     { name = "rich" },
-    { name = "sentry-crashpad" },
     { name = "tomlkit" },
     { name = "typing-extensions" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ad/db/fb8fbd1c498cbc2d3c31f2b6141fd8a4f45fb84374cc48ce98289a9c169c/endstone-0.11.3-cp310-cp310-manylinux_2_31_x86_64.whl", hash = "sha256:89d6c0b3fecf749950731bf2ef2f6e75ae74910dbad66601b1ea0baf158133c2", size = 49849636, upload-time = "2026-04-02T16:22:55.898Z" },
-    { url = "https://files.pythonhosted.org/packages/57/8b/3b58bf75b29b7c487c48d7995f253047028d448c9fc1f081797a7ac87d23/endstone-0.11.3-cp310-cp310-win_amd64.whl", hash = "sha256:0cb3be2256f3b457090dcc657402b91bd6cfb8b0c3e5ddeaea1e4bbc90cc440a", size = 34874071, upload-time = "2026-04-02T16:23:00.748Z" },
-    { url = "https://files.pythonhosted.org/packages/94/e1/9be374f6ec0d03e09b262ba6b1c24a94521160de769502a3df5e79d48bb4/endstone-0.11.3-cp311-cp311-manylinux_2_31_x86_64.whl", hash = "sha256:60db0f466346abfb5857de5b3dc6008b7c4e72fdc3177aa6a5a72fb48f21a96c", size = 50009989, upload-time = "2026-04-02T16:23:05.186Z" },
-    { url = "https://files.pythonhosted.org/packages/81/3a/bf61a21c1a743f8cedb9c2f3c316aaef57457b1cce5978b730bb88cd5847/endstone-0.11.3-cp311-cp311-win_amd64.whl", hash = "sha256:8794c421fd30ec384327bf85215a05e1b3a725f6999863e94827ba7416478bde", size = 34870154, upload-time = "2026-04-02T16:23:10.023Z" },
-    { url = "https://files.pythonhosted.org/packages/6a/30/dd5302801391f4b904234e4f465f1553fffef6a5e94b8cc67a4282683043/endstone-0.11.3-cp312-cp312-manylinux_2_31_x86_64.whl", hash = "sha256:b40190e315477565843d9428527df3fa44242afd60a68ff0800fe6dd85306b15", size = 50341049, upload-time = "2026-04-02T16:23:15.991Z" },
-    { url = "https://files.pythonhosted.org/packages/b7/d3/2c5bfd2da150a8f241172fb333f066cc641dcd11c35701c34421a5774901/endstone-0.11.3-cp312-cp312-win_amd64.whl", hash = "sha256:8eb488449e5769099e933edb469d8e0718d8d735591e17ba00f00cf38076b5c8", size = 34924067, upload-time = "2026-04-02T16:23:21.147Z" },
-    { url = "https://files.pythonhosted.org/packages/34/17/55799fff2549158cb7350ec3ffcb9de48761de1107dd9275d213e0daf4bc/endstone-0.11.3-cp313-cp313-manylinux_2_31_x86_64.whl", hash = "sha256:2af85406a48b072b8a8084d081210d750cb550736ed63da8fbd50eb453c5a05f", size = 50338721, upload-time = "2026-04-02T16:23:27.468Z" },
-    { url = "https://files.pythonhosted.org/packages/4a/45/6b42fe3e107877cf130b1126ee9cd181a9ad58736c5d8de3a8ac1693268a/endstone-0.11.3-cp313-cp313-win_amd64.whl", hash = "sha256:a018bca4e9e001c018dcb022ece17ee42eda715e0e52076bfd65f8d98ce1eafb", size = 35016960, upload-time = "2026-04-02T16:23:32.477Z" },
-    { url = "https://files.pythonhosted.org/packages/3c/ca/87019f52895bdf0053b00c4453c445b6531136d5338fd5829be50361aee2/endstone-0.11.3-cp314-cp314-manylinux_2_31_x86_64.whl", hash = "sha256:0fd1af722da3f913955c1f97849044132dace461f35a645d71d3e3960d320f33", size = 50300552, upload-time = "2026-04-02T16:23:39.002Z" },
-    { url = "https://files.pythonhosted.org/packages/28/19/76880e4a7cd9bfb465d8f809f3382e456013dd176d4a78f6874166577e01/endstone-0.11.3-cp314-cp314-win_amd64.whl", hash = "sha256:7776b31cb7379abce349ebe1467dc5acaef1de9e9e0ae7f9ce4287f76cff2b57", size = 35363771, upload-time = "2026-04-02T16:23:44.153Z" },
+    { url = "https://files.pythonhosted.org/packages/ff/ef/7f635c6bf576d298d9a2106b0b1be5f4c2ea04a460bfa001112f75f6472b/endstone-0.11.8-cp310-cp310-manylinux_2_31_x86_64.whl", hash = "sha256:b7fabbb9080fffd6845aeb4627adef5282b90373e21160b3fdac0a9d1e9bd85c", size = 44643349, upload-time = "2026-08-07T15:39:30.872Z" },
+    { url = "https://files.pythonhosted.org/packages/35/fe/fccb6489a9375e654e9c060011c7cc66b45d4d851b227d8c3c414d5ac7ed/endstone-0.11.8-cp310-cp310-win_amd64.whl", hash = "sha256:79f7682418995031fe00c669229b21432ac55178da7069825a195ababd1e17fb", size = 19810384, upload-time = "2026-08-07T15:39:35.698Z" },
+    { url = "https://files.pythonhosted.org/packages/ed/6d/ab49a15c94b9cacb819fc2f011f294b5ad51ff1b134cf82a57c5da8d132c/endstone-0.11.8-cp311-cp311-manylinux_2_31_x86_64.whl", hash = "sha256:104f222784bc4d64fb990dfdc5f45ae5b2fea485d90f3c6c0b3cf8cc1898f69f", size = 44814448, upload-time = "2026-08-07T15:39:40.433Z" },
+    { url = "https://files.pythonhosted.org/packages/98/0b/52ce82c15204e29d2b6bfc8b83b33f2c5b2a8457fa37853768c88072b7a7/endstone-0.11.8-cp311-cp311-win_amd64.whl", hash = "sha256:5d5be01e3c75e1797ce0049b134a1e1f36528709ffe48f5070d870e7efa0cb61", size = 19838600, upload-time = "2026-08-07T15:39:44.082Z" },
+    { url = "https://files.pythonhosted.org/packages/68/75/fa1d5f213c474d17d9b9ad4132e351d612e353f279945c9790d75410e15e/endstone-0.11.8-cp312-cp312-manylinux_2_31_x86_64.whl", hash = "sha256:9352c66649f44f30bbdfe86ddbf095da6f1e5c6a15d5a5ae8f72b94aab32407d", size = 45140718, upload-time = "2026-08-07T15:39:48.755Z" },
+    { url = "https://files.pythonhosted.org/packages/5e/91/74e70938b03a01c6a89c4e8198d6a4f9a3cf5ea90223d94f456c0fd31099/endstone-0.11.8-cp312-cp312-win_amd64.whl", hash = "sha256:7cd15086df1a34c42c53ad2c0f2b6a5d5d231f43706c9a66e2dcc1f8f9c66998", size = 19676297, upload-time = "2026-08-07T15:39:52.493Z" },
+    { url = "https://files.pythonhosted.org/packages/46/09/617afadf96edfd3cdef3ff3ec4634ed2ea08a41a3a5053c5e860ffec9bb3/endstone-0.11.8-cp313-cp313-manylinux_2_31_x86_64.whl", hash = "sha256:8c007a15c58c12bdff94b66fc9343aed74199f1e2c60300151260d55a84f853d", size = 45132351, upload-time = "2026-08-07T15:39:57.413Z" },
+    { url = "https://files.pythonhosted.org/packages/40/0b/c0ec3f0385482086596e132556197a0d74ad818bcd8d25f13147123cb083/endstone-0.11.8-cp313-cp313-win_amd64.whl", hash = "sha256:4b355ceea299b90a0139efcf4adb644e79c9232b800f12300586fe7cbf8011fe", size = 19676399, upload-time = "2026-08-07T15:40:01.257Z" },
+    { url = "https://files.pythonhosted.org/packages/9e/bb/69b589219d7e72478fb5e232b0a45832567e79a5bd4a0ad8ea6a07b65f3a/endstone-0.11.8-cp314-cp314-manylinux_2_31_x86_64.whl", hash = "sha256:e72fdfbf1eeda00bb4942f724206d18e218d80d106b60a51cbcf91885830646a", size = 45099690, upload-time = "2026-08-07T15:40:05.872Z" },
+    { url = "https://files.pythonhosted.org/packages/93/40/115aeb1edaf85180dd7279501234e1f9415faaaaf18aa70c659696637cee/endstone-0.11.8-cp314-cp314-win_amd64.whl", hash = "sha256:7ce74bbbd45cbcb242686a79da52ce1a273aeab5de1d103f2c84fe6ea353f09c", size = 19888862, upload-time = "2026-08-07T15:40:09.283Z" },
 ]
 
 [[package]]
@@ -1143,23 +1142,6 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/6b/8c/b1e1666aef7fc6555094d73ae6cd981701781ae85b97ceefc0eebd0b4668/ruff-0.15.13-py3-none-win32.whl", hash = "sha256:4044f94208b3b05ba0fc4a4abd0558cf4d6459bd18325eead7fd8cc66f909b41", size = 10721455, upload-time = "2026-05-14T13:44:35.697Z" },
     { url = "https://files.pythonhosted.org/packages/ab/a6/870a3e8a50590bb92be184ad928c2922f088b00d9dc5c5ec7b924ee08c22/ruff-0.15.13-py3-none-win_amd64.whl", hash = "sha256:7064884d442b7d477b4e7473d12da7f08851d2b1982763c5d3f388a19468a1a4", size = 11900409, upload-time = "2026-05-14T13:44:30.389Z" },
     { url = "https://files.pythonhosted.org/packages/9b/36/9c015cd052fca743dae8cb2aeb16b551444787467db42ceab0fc968865af/ruff-0.15.13-py3-none-win_arm64.whl", hash = "sha256:2471da9bd1068c8c064b5fd9c0c4b6dddffd6369cb1cd68b29993b1709ff1b21", size = 11179336, upload-time = "2026-05-14T13:44:33.026Z" },
-]
-
-[[package]]
-name = "sentry-crashpad"
-version = "0.7.17.1"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/9d/aa/631e76d2262d6bdce3a272cfa64a9fb72ebd2a664c7f3bb18bbb5fe61085/sentry_crashpad-0.7.17.1.tar.gz", hash = "sha256:fb59325b99437c17af26c11a9aaaa0c1e71ddda793cfff728eeced96490a8752", size = 10060, upload-time = "2025-03-02T18:56:06.988Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/a5/8e/a385c18027884c7647f59854e5a0d18726dc6058dd2751066d2317e8e8e8/sentry_crashpad-0.7.17.1-py2.py3-none-macosx_10_9_x86_64.whl", hash = "sha256:9a3ccdf40234ca9e61b0e7e4d5568b32e37fb8588e2ee7944b5b9630ab1244d1", size = 378585, upload-time = "2025-03-02T18:55:51.48Z" },
-    { url = "https://files.pythonhosted.org/packages/99/ef/c4e7b415b2d7e24174d28ed40f5a326395de00d449ec768aebca573d7a47/sentry_crashpad-0.7.17.1-py2.py3-none-macosx_11_0_arm64.whl", hash = "sha256:69fb7be85754138579baa07355b97577b841f248cdaabb6c1cc3cf532d5ebdd0", size = 343641, upload-time = "2025-03-02T18:55:53.271Z" },
-    { url = "https://files.pythonhosted.org/packages/a2/3b/5bd866dd1b228bbd2cc21f8d318c0fba835e4e09f39148f9121c0d3d7d76/sentry_crashpad-0.7.17.1-py2.py3-none-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:01c1dc37213195e9f0a3d8aa11091a14c8aba93900e0ef3adb67d2f0f389284e", size = 442418, upload-time = "2025-03-02T18:55:55.203Z" },
-    { url = "https://files.pythonhosted.org/packages/7e/04/850a657bdc21b662c0f18f2e45477619dda1e35fc5e1e1b86b0c82ec6866/sentry_crashpad-0.7.17.1-py2.py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:0f13af8d7c46fadab04fc4ac080b74ab2cc8e9d16249f8bb3e80ef2ae6ae16eb", size = 492750, upload-time = "2025-03-02T18:55:56.518Z" },
-    { url = "https://files.pythonhosted.org/packages/34/6c/8c5c6b1355ceecd3c45eff8c610996bbf5645317cc48a880934ee0199ffb/sentry_crashpad-0.7.17.1-py2.py3-none-musllinux_1_2_aarch64.whl", hash = "sha256:025be2457fe6049fc13f2b545480fc2e7c8620ffccf736553ca2aabe7d77b593", size = 1415964, upload-time = "2025-03-02T18:55:58.102Z" },
-    { url = "https://files.pythonhosted.org/packages/e6/55/0c106fe8fee76c9a996a383a181b1ded939110d15f325adb8fb13f708407/sentry_crashpad-0.7.17.1-py2.py3-none-musllinux_1_2_i686.whl", hash = "sha256:1b9708ebf2818c843730e861867b45d95d5ddbdfc3a5645bca37b26457264f04", size = 1635117, upload-time = "2025-03-02T18:56:00.615Z" },
-    { url = "https://files.pythonhosted.org/packages/9f/fb/6f23fbcedb95eb37532936c77c3937bd2fc21ad57d45989f2af4e40c7973/sentry_crashpad-0.7.17.1-py2.py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:4f11b628d580b4584543e0e37a8d91fb6e420e086e7ae0727d50e39fbdfd4b04", size = 1502094, upload-time = "2025-03-02T18:56:02.504Z" },
-    { url = "https://files.pythonhosted.org/packages/df/b2/859bff54a5caa0f7acc6870566f9f3e55383ecdb446f487bfe3849530f42/sentry_crashpad-0.7.17.1-py2.py3-none-win32.whl", hash = "sha256:e0a937ec230b0429551c3eea9938a01c983e7fa9ebe3e2cdc3aceba0ecb54a88", size = 278811, upload-time = "2025-03-02T18:56:04.499Z" },
-    { url = "https://files.pythonhosted.org/packages/89/25/f677c73abe5d82da4fb2488ff1678a31f5b889a1b867a4365325675bc86a/sentry_crashpad-0.7.17.1-py2.py3-none-win_amd64.whl", hash = "sha256:1972ba9015ee41fdf4f6f24473a9c7ee47fd0c3c26e5de5ddbfa1e5f18fd5650", size = 278814, upload-time = "2025-03-02T18:56:05.801Z" },
 ]
 
 [[package]]
